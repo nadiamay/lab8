@@ -1,0 +1,7 @@
+plugins {
+    id 'application'
+    id 'org.jetbrains.kotlin.jvm'
+}
+application {
+    mainClass = 'ru.pkgh.lab8.Lab8Kt'
+}
